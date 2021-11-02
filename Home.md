@@ -10,8 +10,8 @@
 
 * 내용
   - 1회 (11월 4일): [Cropbox 프레임워크 소개](https://nbviewer.org/github/cropbox/cropbox-workshop-2021/blob/main/01-Introduction.ipynb)
-  - 2회 (11월 18일): Cropbox 응용 I: 생물계절 모형
-  - 3회 (12월 2일): Cropbox 응용 II: 광합성 모형
+  - 2회 (11월 18일): Cropbox 응용 I: 광합성 모형
+  - 3회 (12월 2일): Cropbox 응용 II: 생물계절 모형
   - 4회 (12월 18일): Cropbox 응용 III: 기타
   - 순차적으로 진행되므로 빠짐없이 수강하는 것을 권장
 
