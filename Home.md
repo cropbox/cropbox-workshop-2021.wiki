@@ -10,9 +10,9 @@
 
 * 내용
   - 1회 (11월 4일): [Cropbox 프레임워크 소개](https://nbviewer.org/github/cropbox/cropbox-workshop-2021/blob/main/01-Introduction.ipynb)
-  - 2회 (11월 18일): Cropbox 응용 I: 광합성 모형
-  - 3회 (12월 2일): Cropbox 응용 II: 생물계절 모형
-  - 4회 (12월 18일): Cropbox 응용 III: 기타
+  - 2회 (11월 18일): [Cropbox 응용 I: 광합성 모형](https://nbviewer.org/github/cropbox/cropbox-workshop-2021/blob/main/02-Photosynthesis.ipynb)
+  - 3회 (12월 2일): [Cropbox 응용 II: 생물계절 모형](https://nbviewer.org/github/cropbox/cropbox-workshop-2021/blob/main/03-Phenology.ipynb)
+  - 4회 (12월 16일): [Cropbox 응용 III: 모형 통합](https://nbviewer.org/github/cropbox/cropbox-workshop-2021/blob/main/04-Integration.ipynb)
   - 순차적으로 진행되므로 빠짐없이 수강하는 것을 권장
 
 * 강사: 워싱턴대학교 박사후연구원 윤경담
